@@ -1,5 +1,5 @@
-* [ Home ] (Home) 
+* [Home](https://github.com/AmandaPilsuma/ubiquitous-carnival/w)
 * Quick starts
-     * [ Getting started ] (Getting-started) 
-     * [Samples] (Samples)
+     * [Getting started](https://github.com/AmandaPilsuma/ubiquitous-carnival/wiki/Getting-started)
+     * [Samples](https://github.com/AmandaPilsuma/ubiquitous-carnival/wiki/samples)
  
